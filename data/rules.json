@@ -1,0 +1,33 @@
+{
+  "_comment": "Residency rules, SIMPLIFIED for planning. They are not legal advice. 'usersIn' = which users the rule protects (a jurisdiction or country code); 'allowedDataIn' = where their data may be stored (jurisdictions or country codes). Have a lawyer confirm before relying on any rule.",
+  "rules": [
+    {
+      "id": "gdpr_strict",
+      "name": "EU users' data stays in the EU",
+      "usersIn": ["EU"],
+      "allowedDataIn": ["EU"],
+      "note": "Conservative reading. Real GDPR also permits transfers with adequacy decisions or standard contractual clauses."
+    },
+    {
+      "id": "gdpr_adequacy",
+      "name": "EU users' data stays in the EU or an adequate country",
+      "usersIn": ["EU"],
+      "allowedDataIn": ["EU", "UK", "JP", "KR", "CA"],
+      "note": "Simplified list of destinations the EU has treated as adequate. Check the current European Commission list."
+    },
+    {
+      "id": "uk_gdpr",
+      "name": "UK users' data stays in the UK or EU",
+      "usersIn": ["UK"],
+      "allowedDataIn": ["UK", "EU"],
+      "note": "Simplified. The UK treats the EU/EEA as adequate."
+    },
+    {
+      "id": "india_local",
+      "name": "India users' data stays in India",
+      "usersIn": ["IN"],
+      "allowedDataIn": ["IN"],
+      "note": "Not a general legal requirement. Some sectors (for example payments data) have local-storage rules, so use this for those."
+    }
+  ]
+}

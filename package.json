@@ -1,0 +1,34 @@
+{
+  "name": "archplan",
+  "version": "0.1.0",
+  "description": "Plan where your servers should live around the world, and check the plan for latency, cost, data residency and failover.",
+  "private": true,
+  "license": "CPAL-1.0",
+  "type": "module",
+  "bin": {
+    "archplan": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "data",
+    "examples"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/cli.ts",
+    "test": "node --import tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "validate-data": "tsx src/cli.ts validate"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

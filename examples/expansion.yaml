@@ -1,0 +1,19 @@
+# A SaaS company expanding from the US into India and Germany.
+name: Global SaaS expansion
+budget_monthly_usd: 800
+latency_target_ms: 150
+
+# Share of users per country (any numbers; they are normalised).
+users:
+  US: 60
+  IN: 25
+  DE: 15
+
+# Where each group's data may be stored.
+residency:
+  - rule: gdpr_strict
+
+# A design to check with `archplan check`. Leave it out and use `archplan plan` to find one.
+design:
+  regions: [us-east-1, eu-central-1, ap-south-1]
+  routing: nearest

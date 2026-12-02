@@ -1,0 +1,19 @@
+{
+  "_comment": "Cloud regions. Coordinates are approximate city locations. 'jurisdiction' is the legal area used by residency rules (EU members share 'EU'). Community edits welcome.",
+  "regions": [
+    { "id": "us-east-1", "provider": "aws", "name": "N. Virginia", "country": "US", "jurisdiction": "US", "lat": 38.9, "lon": -77.4 },
+    { "id": "us-east-2", "provider": "aws", "name": "Ohio", "country": "US", "jurisdiction": "US", "lat": 40.0, "lon": -83.0 },
+    { "id": "us-west-2", "provider": "aws", "name": "Oregon", "country": "US", "jurisdiction": "US", "lat": 45.8, "lon": -119.7 },
+    { "id": "ca-central-1", "provider": "aws", "name": "Montreal", "country": "CA", "jurisdiction": "CA", "lat": 45.5, "lon": -73.6 },
+    { "id": "sa-east-1", "provider": "aws", "name": "Sao Paulo", "country": "BR", "jurisdiction": "BR", "lat": -23.5, "lon": -46.6 },
+    { "id": "eu-west-1", "provider": "aws", "name": "Ireland", "country": "IE", "jurisdiction": "EU", "lat": 53.3, "lon": -6.3 },
+    { "id": "eu-west-2", "provider": "aws", "name": "London", "country": "GB", "jurisdiction": "UK", "lat": 51.5, "lon": -0.1 },
+    { "id": "eu-central-1", "provider": "aws", "name": "Frankfurt", "country": "DE", "jurisdiction": "EU", "lat": 50.1, "lon": 8.7 },
+    { "id": "eu-north-1", "provider": "aws", "name": "Stockholm", "country": "SE", "jurisdiction": "EU", "lat": 59.3, "lon": 18.1 },
+    { "id": "ap-south-1", "provider": "aws", "name": "Mumbai", "country": "IN", "jurisdiction": "IN", "lat": 19.1, "lon": 72.9 },
+    { "id": "ap-southeast-1", "provider": "aws", "name": "Singapore", "country": "SG", "jurisdiction": "SG", "lat": 1.35, "lon": 103.8 },
+    { "id": "ap-northeast-1", "provider": "aws", "name": "Tokyo", "country": "JP", "jurisdiction": "JP", "lat": 35.7, "lon": 139.7 },
+    { "id": "ap-southeast-2", "provider": "aws", "name": "Sydney", "country": "AU", "jurisdiction": "AU", "lat": -33.9, "lon": 151.2 },
+    { "id": "af-south-1", "provider": "aws", "name": "Cape Town", "country": "ZA", "jurisdiction": "ZA", "lat": -33.9, "lon": 18.4 }
+  ]
+}

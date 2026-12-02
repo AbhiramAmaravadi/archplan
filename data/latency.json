@@ -1,0 +1,6 @@
+{
+  "_comment": "ESTIMATED round-trip time = baseMs + msPerKm * great-circle distance. This is a rough model, NOT a measurement. Real measurements go in data/measurements/ (see CONTRIBUTING.md) and always win over the model. 'overrides' here is for quick manual tweaks (key 'COUNTRY|region-id', value in ms).",
+  "baseMs": 6,
+  "msPerKm": 0.015,
+  "overrides": {}
+}

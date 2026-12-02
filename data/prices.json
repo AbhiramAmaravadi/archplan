@@ -1,0 +1,20 @@
+{
+  "_comment": "ILLUSTRATIVE placeholders, NOT live prices. 'referenceStackMonthlyUsd' is the monthly cost of one small reference stack (2 app servers, 1 database, 1 load balancer) in the cheapest region; 'priceIndex' scales it per region. Replace with real price data before relying on cost numbers.",
+  "referenceStackMonthlyUsd": 180,
+  "priceIndex": {
+    "us-east-1": 1.0,
+    "us-east-2": 1.0,
+    "us-west-2": 1.0,
+    "ca-central-1": 1.05,
+    "sa-east-1": 1.5,
+    "eu-west-1": 1.08,
+    "eu-west-2": 1.12,
+    "eu-central-1": 1.14,
+    "eu-north-1": 1.02,
+    "ap-south-1": 1.07,
+    "ap-southeast-1": 1.16,
+    "ap-northeast-1": 1.27,
+    "ap-southeast-2": 1.2,
+    "af-south-1": 1.38
+  }
+}
